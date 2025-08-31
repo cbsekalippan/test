@@ -1,0 +1,10 @@
+x=int(input("enter number: "))
+y=int(input("enter number: "))
+print(x+y)
+print(x*y)
+print(x/y)
+print(x-y)
+s=input("enter string1: ")
+s1=input("enter string2:")
+s2=s+s1
+print(s2)
